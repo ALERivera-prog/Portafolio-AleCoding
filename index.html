@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aroma & Grano | Cafetería Artesanal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="logo">
+            <i class="fas fa-coffee"></i> Aroma & Grano
+        </div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>El Arte del Café en tu Taza</h1>
+            <p>Descubre sabores únicos, tostados artesanales y un ambiente inolvidable.</p>
+            <a href="#menu" class="btn">Ver Menú</a>
+        </div>
+    </header>
+
+    <section id="nosotros" class="about section-padding">
+        <div class="container">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Barista preparando café">
+            </div>
+            <div class="about-text">
+                <h2>Nuestra Historia</h2>
+                <p>En **Aroma & Grano**, no solo servimos café; creamos experiencias. Desde 2015, seleccionamos los mejores granos de altura de Chiapas y Veracruz para traerte un sabor auténtico y robusto.</p>
+                <p>Nuestra misión es ser tu refugio diario, el lugar donde las ideas fluyen con el aroma de un buen espresso.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu section-padding">
+        <div class="container">
+            <h2 class="section-title">Nuestros Especiales</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Cappuccino">
+                    <div class="card-content">
+                        <h3>Cappuccino Artesanal</h3>
+                        <p>Espresso doble con leche texturizada y arte latte.</p>
+                        <span class="price">$55.00</span>
+                        <button class="btn-order" onclick="pedirProducto('Cappuccino')">Ordenar</button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1517701604599-bb29b5c5090c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Panque">
+                    <div class="card-content">
+                        <h3>Croissant de Almendra</h3>
+                        <p>Horneado diariamente, crujiente y relleno de crema.</p>
+                        <span class="price">$45.00</span>
+                        <button class="btn-order" onclick="pedirProducto('Croissant')">Ordenar</button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Cold Brew">
+                    <div class="card-content">
+                        <h3>Cold Brew Nitro</h3>
+                        <p>Maceración en frío por 24 horas. Intenso y suave.</p>
+                        <span class="price">$60.00</span>
+                        <button class="btn-order" onclick="pedirProducto('Cold Brew')">Ordenar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact section-padding">
+        <div class="container">
+            <h2 class="section-title">Visítanos</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Av. Reforma 123, Ciudad de México</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+52 55 1234 5678</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <p>Lun - Dom: 7:00 AM - 10:00 PM</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Tu Nombre" required>
+                    <input type="email" placeholder="Tu Correo" required>
+                    <textarea rows="5" placeholder="¿Tienes alguna duda o pedido especial?"></textarea>
+                    <button type="submit" class="btn">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Aroma & Grano. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
